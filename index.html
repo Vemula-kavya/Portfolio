@@ -1,138 +1,745 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kavya Vemula Portfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f4f4f4;
-    }
-    header {
-      background: linear-gradient(135deg, #4a90e2, #6a11cb);
-      color: #fff;
-      padding: 30px;
-      text-align: center;
-    }
-    nav {
-      background: #333;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    nav a:hover {
-      color: #4a90e2;
-    }
-    section {
-      padding: 20px;
-      max-width: 900px;
-      margin: auto;
-    }
-    .card {
-      background: white;
-      padding: 20px;
-      margin: 15px 0;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    }
-    .skills span {
-      display: inline-block;
-      background: #4a90e2;
-      color: white;
-      padding: 5px 10px;
-      margin: 5px;
-      border-radius: 5px;
-      font-size: 14px;
-    }
-    footer {
-      background: #333;
-      color: white;
-      text-align: center;
-      padding: 10px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Kavya Vemula's professional portfolio showcasing skills, education, projects and certifications.">
+
+    <meta name="author" content="Kavya Vemula">
+
+    <title>Kavya Vemula | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-<header>
-  <h1>Kavya Vemula</h1>
-  <p>Computer Science Student | MERN Stack Developer | Java Enthusiast</p>
+<!-- NAVBAR -->
+
+<header class="header">
+
+    <a href="#home" class="logo">Kavya<span></span></a>
+
+    <nav class="navbar" id="navbar">
+
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="nav-actions">
+
+        <button id="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </div>
+
 </header>
 
-<nav>
-  <a href="#about">About</a>
-  <a href="#skills">Skills</a>
-  <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
-</nav>
 
-<section id="about">
-  <div class="card">
-    <h2>About Me</h2>
-    <p>I am a passionate Computer Science student with hands-on experience in MERN Stack and Java Full Stack development. I enjoy building scalable web applications and solving real-world problems through technology.</p>
-    <p>I am currently seeking opportunities as an Engineer Trainee where I can apply my skills and grow as a software developer.</p>
-  </div>
-</section>
+<!-- HOME SECTION -->
 
-<section id="skills">
-  <div class="card">
-    <h2>Skills</h2>
-    <div class="skills">
-      <span>Java</span>
-      <span>Python</span>
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>JavaScript</span>
-      <span>ReactJS</span>
-      <span>Node.js</span>
-      <span>Express.js</span>
-      <span>MongoDB</span>
-      <span>SQL</span>
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Kavya Vemula</span></h1>
+
+        <h2>I'm an <span class="typing"></span></h2>
+
+        <p class="home-description">
+            An Artificial Intelligence and Machine Learning graduate
+            passionate about web development, technology and
+            solving real-world problems through creative solutions.
+        </p>
+
+        <div class="home-buttons">
+
+            <a href="#projects" class="btn">Explore My Work</a>
+
+            
+
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://github.com/Vemula-kavya" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:vemulakavya456@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+        </div>
+
     </div>
-  </div>
+
+    <div class="home-image">
+
+    <div class="image-circle">
+
+       <img src="C:\Users\vemul\Downloads\kavya.png">
+             alt="Kavya Vemula profile photo">
+
+    </div>
+
+    <div class="floating-card">
+
+        <i class="fas fa-code"></i>
+
+        <span>Passionate Learner</span>
+
+    </div>
+
+</div>
 </section>
 
-<section id="projects">
-  <div class="card">
-    <h2>Projects</h2>
-    <h3>Restaurant Web Application 🍽️</h3>
-    <p>Developed a full-stack web application using the MERN stack (MongoDB, Express.js, React.js, Node.js).</p>
-    <ul>
-      <li>Implemented CRUD operations for menu and orders</li>
-      <li>Designed responsive UI using ReactJS</li>
-      <li>Improved performance with efficient state management</li>
-    </ul>
 
-    <h3>Smart Study Planner 📚</h3>
-    <p>Created a front-end application to help students manage their study schedules effectively.</p>
-    <ul>
-      <li>Built using ReactJS, HTML, CSS, and JavaScript</li>
-      <li>Included scheduling and reminder features</li>
-      <li>Improved productivity with clean UI design</li>
-    </ul>
-  </div>
+<!-- ABOUT SECTION -->
+
+<section class="section" id="about">
+
+    <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-card">
+
+        <h3>Who Am I?</h3>
+
+        <p>
+            I am Kavya Vemula, an Artificial Intelligence and Machine Learning
+            graduate from Jayamukhi Institute of Technological Sciences.
+            I am interested in web development and building useful applications.
+        </p>
+
+        <p>
+            I have worked on academic and personal projects involving
+            Python, React.js, HTML, CSS and JavaScript.
+            These experiences helped me improve my problem-solving,
+            teamwork and technical skills.
+        </p>
+
+        <p>
+            I am a quick learner, adaptable and dedicated to continuous
+            learning. I am looking for an opportunity to begin my
+            professional career, apply my knowledge and grow with an organization.
+        </p>
+
+        <div class="about-details">
+
+            <div>
+                <strong>Name:</strong>
+                <span>Kavya Vemula</span>
+            </div>
+
+            <div>
+                <strong>Qualification:</strong>
+                <span>B.Tech – AI & ML</span>
+            </div>
+
+            <div>
+                <strong>Location:</strong>
+                <span>Warangal, Telangana</span>
+            </div>
+
+            <div>
+                <strong>Email:</strong>
+                <span>vemulakavya456@gmail.com</span>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section id="contact">
-  <div class="card">
-    <h2>Contact</h2>
-    <p><strong>Email:</strong> vemulakavya456@gmail.com</p>
-    <p><strong>Phone:</strong> +91 8978244534</p>
-    <p><strong>GitHub:</strong> https://github.com/Vemula-kavya</p>
-  </div>
+
+<!-- SKILLS SECTION -->
+
+<section class="section" id="skills">
+
+    <div class="section-heading">
+        <p>MY TECHNICAL KNOWLEDGE</p>
+        <h2>Technical <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+
+            <i class="fas fa-code"></i>
+
+            <h3>Programming</h3>
+
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>JavaScript</span>
+            </div>
+
+        </div>
+
+
+        <div class="skill-card">
+
+            <i class="fas fa-laptop-code"></i>
+
+            <h3>Frontend Development</h3>
+
+            <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>React.js</span>
+            </div>
+
+        </div>
+
+
+        <div class="skill-card">
+
+            <i class="fas fa-database"></i>
+
+            <h3>Database</h3>
+
+            <div class="skill-tags">
+                <span>SQL</span>
+                <span>MySQL</span>
+            </div>
+
+        </div>
+
+
+        <div class="skill-card">
+
+            <i class="fas fa-tools"></i>
+
+            <h3>Development Tools</h3>
+
+            <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Rest APIs</span>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<footer>
-  <p>© 2026 Kavya Vemula | Portfolio</p>
+
+<!-- EDUCATION SECTION -->
+
+<section class="section" id="education">
+
+    <div class="section-heading">
+        <p>MY ACADEMIC BACKGROUND</p>
+        <h2>My <span>Education</span></h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="timeline-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+
+            <div class="timeline-content">
+
+                <span class="year">B.Tech</span>
+
+                <h3>Artificial Intelligence and Machine Learning</h3>
+
+                <p>Jayamukhi Institute of Technological Sciences</p>
+
+                <p>Narsampet, Telangana</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-icon">
+                <i class="fas fa-school"></i>
+            </div>
+
+            <div class="timeline-content">
+
+                <span class="year">Intermediate – 2022</span>
+
+                <h3>MPC</h3>
+
+                <p>Ekashila Junior College</p>
+
+                <p>Marks: 973/1000</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <div class="timeline-icon">
+                <i class="fas fa-book"></i>
+            </div>
+
+            <div class="timeline-content">
+
+                <span class="year">SSC – 2020</span>
+
+                <h3>Secondary School Education</h3>
+
+                <p>Tetrahedron Model School</p>
+
+                <p>GPA: 10</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+
+<section class="section" id="experience">
+
+    <div class="section-heading">
+        <p>MY LEARNING JOURNEY</p>
+        <h2>Training & <span>Experience</span></h2>
+    </div>
+
+    <div class="experience-grid">
+
+        <div class="experience-card">
+
+            <i class="fas fa-laptop-code"></i>
+
+            <h3>Full Stack Development Training</h3>
+
+            <p class="company">ExcelR</p>
+
+            <p>
+                Completed training covering frontend and backend
+                development concepts and practical exercises.
+            </p>
+
+        </div>
+
+
+        <div class="experience-card">
+
+            <i class="fas fa-brain"></i>
+
+            <h3>AI Variant Internship</h3>
+
+            <p class="company">AIVariant</p>
+
+            <p>
+                Internship experience involving technical learning
+                and practical exposure.
+            </p>
+
+        </div>
+
+
+        <div class="experience-card">
+
+            <i class="fas fa-project-diagram"></i>
+
+            <h3>Academic Project Experience</h3>
+
+            <p class="company">Final Year Project</p>
+
+            <p>
+                Worked as a team lead on Fake Profile Detection
+                Using Neural Networks, contributing to development,
+                integration and testing.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section class="section" id="projects">
+
+    <div class="section-heading">
+        <p>MY RECENT WORK</p>
+        <h2>My <span>Projects</span></h2>
+    </div>
+
+
+    <div class="project-filters">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+
+        <button class="filter-btn" data-filter="aiml">AI / ML</button>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+
+        <div class="project-card" data-category="aiml">
+
+            <div class="project-image">
+                <img src="assets/projects/fake-profile.png" alt="Fake Profile Detection Project"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <div class="project-info">
+
+                <span class="project-type">AI / ML</span>
+
+                <h3>Fake Profile Detection</h3>
+
+                <p>
+                    Developed a machine learning-based system
+                    to identify fake social media profiles
+                    using neural networks.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>TensorFlow</span>
+                    <span>Keras</span>
+                    <span>Scikit-learn</span>
+                </div>
+
+                <a href="https://github.com/Vemula-kavya"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    GitHub <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card" data-category="frontend">
+
+            <div class="project-image">
+                <img src="assets/projects/smart-study.png" alt="Smart Study Planner Project"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <div class="project-info">
+
+                <span class="project-type">Frontend</span>
+
+                <h3>Smart Study Planner</h3>
+
+                <p>
+                    Created a student-focused application
+                    to organize study schedules, tasks,
+                    deadlines and reminders.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>React.js</span>
+                </div>
+
+                <a href="https://github.com/Vemula-kavya/Smart-Study-Planner"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    GitHub <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="https://vemula-kavya.github.io/Smart-Study-Planner/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    Live Demo <i class="fas fa-external-link-alt"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card" data-category="fullstack">
+
+            <div class="project-image">
+                <img src="assets/projects/restaurant.png" alt="Restaurant Application"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <div class="project-info">
+
+                <span class="project-type">Full Stack</span>
+
+                <h3>Restaurant Web Application</h3>
+
+                <p>
+                    Developed a restaurant web application
+                    with menu management and order-related
+                    functionality.
+                </p>
+
+                <div class="project-tech">
+                    <span>React.js</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://github.com/Vemula-kavya"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    GitHub <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card" data-category="fullstack">
+
+            <div class="project-image">
+                <img src="assets/projects/ecommerce.png" alt="E-Commerce Application"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <div class="project-info">
+
+                <span class="project-type">Full Stack</span>
+
+                <h3>E-Commerce Application</h3>
+
+                <p>
+                    Developed an e-commerce application
+                    with product management, authentication
+                    and order-related features.
+                </p>
+
+                <div class="project-tech">
+                    <span>React.js</span>
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                </div>
+
+                <a href="https://github.com/Vemula-kavya"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">
+                    GitHub <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+
+<section class="section" id="certifications">
+
+    <div class="section-heading">
+        <p>MY ACHIEVEMENTS</p>
+        <h2>Certifications & <span>Learning</span></h2>
+    </div>
+
+    <div class="certification-grid">
+
+        <div class="certification-card">
+
+            <i class="fas fa-certificate"></i>
+
+            <h3>Career Essentials in Generative AI</h3>
+
+            <p>Microsoft & LinkedIn Learning</p>
+
+        </div>
+
+
+        <div class="certification-card">
+
+            <i class="fas fa-code"></i>
+
+            <h3>Python Programming & R Fundamentals</h3>
+
+            <p>Infosys Springboard</p>
+
+        </div>
+
+
+        <div class="certification-card">
+
+            <i class="fas fa-laptop"></i>
+
+            <h3>Full Stack Development Training</h3>
+
+            <p>ExcelR</p>
+
+        </div>
+
+
+        <div class="certification-card">
+
+            <i class="fas fa-award"></i>
+
+            <h3>TATA Crucible Campus Quiz 2025</h3>
+
+            <p>Participant</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="section" id="contact">
+
+    <div class="section-heading">
+        <p>LET'S CONNECT</p>
+        <h2>Contact <span>Me</span></h2>
+    </div>
+
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Let's Work Together</h3>
+
+            <p>
+                I am open to learning opportunities,
+                professional connections and career opportunities.
+            </p>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>vemulakavya456@gmail.com</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Warangal, Telangana, India</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/Vemula-kavya"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub Profile
+                </a>
+            </div>
+
+        </div>
+
+
+        <form class="contact-form" id="contact-form">
+
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <input type="text" id="subject" placeholder="Subject" required>
+
+            <textarea id="message" rows="6"
+                      placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+
+            <p id="form-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <h3>Kavya Vemula</h3>
+
+    <p>Building skills, creating projects and growing every day.</p>
+
+    <div class="footer-social">
+
+        <a href="https://github.com/Vemula-kavya" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="mailto:vemulakavya456@gmail.com">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © <span id="current-year"></span> Kavya Vemula. All Rights Reserved.
+    </p>
+
 </footer>
+
+
+<button id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
